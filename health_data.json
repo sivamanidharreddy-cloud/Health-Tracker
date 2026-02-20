@@ -1,0 +1,33 @@
+{
+  "habits": {
+    "drinking": {
+      "category": "exercise",
+      "created_date": "2026-02-20T20:48:43.394743",
+      "completed_days": []
+    },
+    "9": {
+      "category": "general",
+      "created_date": "2026-02-20T20:49:15.203730",
+      "completed_days": []
+    }
+  },
+  "health_metrics": {
+    "weight": [
+      {
+        "date": "2026-02-20",
+        "value": 1.0,
+        "unit": "litres",
+        "timestamp": "2026-02-20T20:49:35.463333"
+      }
+    ],
+    "water intake": [
+      {
+        "date": "2026-02-20",
+        "value": 1.0,
+        "unit": "litres",
+        "timestamp": "2026-02-20T20:58:22.383802"
+      }
+    ]
+  },
+  "daily_logs": {}
+}
